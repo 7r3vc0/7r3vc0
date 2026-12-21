@@ -191,6 +191,34 @@ Demonstrates foundational knowledge and skills in responsive web design and fron
 
 </div>
 
+---
+
+## 📡 CONNECTION HUB
+
+<div align="center">
+
+*Every great adventure starts with a connection.*
+
+<a href="https://github.com/7r3vc0">
+<img src="https://img.shields.io/badge/GitHub-7r3vc0-0066FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:trevgarcia80@yahoo.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-FF8C1A?style=for-the-badge&logo=yahoo&logoColor=white" />
+</a>
+
+<br><br>
+
+**Interested in connecting, collaborating, or discussing opportunities?**
+
+Feel free to reach out!
+
+<br>
+
+💙 Building the future, one project at a time. 🧡
+
+</div>
+
 **⚡ Speed of Sonic. 🛠️ Ingenuity of Tails.**
 
 </div>
