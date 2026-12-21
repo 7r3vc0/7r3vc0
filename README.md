@@ -31,7 +31,7 @@ I enjoy experimenting with new technologies, developing personal projects, and e
 ---
 ---
 
-## ⚡ TECHNICAL SKILL EM
+## ⚡ TECHNICAL SKILL EMBLEMS
 <div align="center">
 
 ### 🔵 Programming & Web
