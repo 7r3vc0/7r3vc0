@@ -58,6 +58,52 @@ I enjoy experimenting with new technologies, developing personal projects, and e
 
 <div align="center">
 
+---
+
+## 🛠️ TAILS' WORKSHOP
+<div align="center">
+
+*Where ideas become applications.*
+
+</div>
+
+### 💍 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 📝 Little Letters
+
+**React · JavaScript · CSS · Vite**
+
+An interactive early-literacy and handwriting application designed to make learning letters and words engaging through guided activities and progression.
+
+**Status:** In Development
+
+[View Repository](https://github.com/7r3vc0/little-letters)
+
+</td>
+<td width="50%">
+
+### 🎮 Falco's Gaming Library API
+
+**Python · Flask · REST API**
+
+A backend development project focused on building a gaming library API with game management, data validation, and RESTful endpoints.
+
+**Status:** In Development
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**⚡ Every project is another level conquered.**
+
+</div>
+
 **⚡ Speed of Sonic. 🛠️ Ingenuity of Tails.**
 
 </div>
