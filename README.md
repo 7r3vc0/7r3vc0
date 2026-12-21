@@ -165,6 +165,32 @@ Demonstrates foundational knowledge and skills in responsive web design and fron
 
 </div>
 
+---
+
+## ⚡ SPEED ZONE
+
+<div align="center">
+
+*Every commit moves you forward.*
+
+### 💙 Developer Statistics
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=7r3vc0&show_icons=true&hide_border=true&bg_color=071A38&title_color=0066FF&text_color=F5F8FF&icon_color=FF8C1A&include_all_commits=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7r3vc0&layout=compact&hide_border=true&bg_color=071A38&title_color=0066FF&text_color=F5F8FF" />
+
+### 🏆 Contribution Streak
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=7r3vc0&hide_border=true&background=071A38&ring=FFD700&fire=FF8C1A&currStreakLabel=0066FF&sideLabels=F5F8FF&dates=F5F8FF" />
+
+</div>
+
+<div align="center">
+
+**💍 One commit at a time. One level at a time.**
+
+</div>
+
 **⚡ Speed of Sonic. 🛠️ Ingenuity of Tails.**
 
 </div>
