@@ -94,6 +94,8 @@ A backend development project focused on building a gaming library API with game
 
 **Status:** In Development
 
+[🔗 View Repository](https://github.com/7r3vc0/falcos-gaming-library-api)
+
 </td>
 </tr>
 </table>
