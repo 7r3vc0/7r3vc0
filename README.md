@@ -106,6 +106,65 @@ A backend development project focused on building a gaming library API with game
 
 </div>
 
+---
+
+## 🏆 ACHIEVEMENT ARCHIVE
+
+<div align="center">
+
+*Every milestone represents progress. Every achievement represents dedication.*
+
+</div>
+
+### 💍 Academic Progress
+
+<table>
+<tr>
+<td width="60%">
+
+**Maestro College — Dallas, TX**
+
+Associate of Applied Science (AAS)  
+AI Software Engineering
+
+- 🎓 Expected Graduation: May 2027
+- 💍 Cumulative GPA: 4.00
+- 🔵 Status: Currently Enrolled
+
+</td>
+<td width="40%" align="center">
+
+# 💍
+### LEVEL IN PROGRESS
+
+**AI SOFTWARE ENGINEERING**
+
+</td>
+</tr>
+</table>
+
+### 🏆 Certifications & Credentials
+
+<table>
+<tr>
+<td width="100%">
+
+### 🏆 Legacy Responsive Web Design V8 Developer Certification
+
+**Issued:** December 17, 2025
+
+Demonstrates foundational knowledge and skills in responsive web design and front-end development.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**💍 Collecting knowledge. Building experience. Unlocking possibilities.**
+
+</div>
+
 **⚡ Speed of Sonic. 🛠️ Ingenuity of Tails.**
 
 </div>
