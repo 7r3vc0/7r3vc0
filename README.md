@@ -1,3 +1,12 @@
+<a id="top"></a>
+<div align="right">
+
+[📄 RESUME](https://7r3vc0.github.io/) &nbsp; | &nbsp; [🛠️ PROJECTS](#-tails-workshop) &nbsp; | &nbsp; [🏆 ACHIEVEMENTS](#-achievement-archive) &nbsp; | &nbsp; [👋 ABOUT](#-about-me) &nbsp; | &nbsp; [📡 CONTACT](#-connection-hub)
+
+</div>
+
+---
+
 <div align="center">
 
 # 💙 7r3vc0 | Developer Profile 🧡
@@ -28,8 +37,9 @@ I enjoy experimenting with new technologies, developing personal projects, and e
 - 🤖 Exploring AI development and automation.
 - 💻 Creating personal projects that combine technology and creativity.
 
----
----
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
+</div>
 
 ## ⚡ TECHNICAL SKILL EMBLEMS
 <div align="center">
@@ -54,6 +64,10 @@ I enjoy experimenting with new technologies, developing personal projects, and e
 <img src="https://img.shields.io/badge/NoSQL-FF8C1A?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/AI_Engineering-071A38?style=for-the-badge&logo=openai&logoColor=white" />
 
+</div>
+
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
 </div>
 
 <div align="center">
@@ -103,6 +117,10 @@ A backend development project focused on building a gaming library API with game
 <div align="center">
 
 **⚡ Every project is another level conquered.**
+
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
+</div>
 
 </div>
 
@@ -163,6 +181,10 @@ Demonstrates foundational knowledge and skills in responsive web design and fron
 
 **💍 Collecting knowledge. Building experience. Unlocking possibilities.**
 
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
+</div>
+
 </div>
 
 ---
@@ -188,6 +210,10 @@ Demonstrates foundational knowledge and skills in responsive web design and fron
 <div align="center">
 
 **💍 One commit at a time. One level at a time.**
+
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
+</div>
 
 </div>
 
@@ -216,6 +242,10 @@ Feel free to reach out!
 <br>
 
 💙 Building the future, one project at a time. 🧡
+
+<div align="right">
+  <a href="#top">⬆️ Back to Top</a>
+</div>
 
 </div>
 
